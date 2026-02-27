@@ -10,3 +10,5 @@ A pricing analytics simulator that estimates demand, revenue, and profitability 
 
 ## Run
 Open `index.html` in your browser.
+
+Review burst seed PR (2026-02-27).
